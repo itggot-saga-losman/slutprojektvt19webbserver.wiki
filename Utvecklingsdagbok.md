@@ -26,7 +26,7 @@ Jag löste mina problem genom att söka på internet, fråga david och mina komp
 Nästa gång skall jag försöka lista ut hur mitt ER-diagram så att jag kan få en bra strukturerad databas. 
 Jag vill också komma igång med att koda för att praktikt se hur saker skall fungera. 
 
-# Er och Css
+# ER och Css
 _08/04/2019_
 ### Vad gjorde jag?
 Idag fortsatte jag med att försöka komma på hur min databas skall fungera, alltså skapa mitt ER-diagram. Jag började även styla min startsida på mobil-vy. 
