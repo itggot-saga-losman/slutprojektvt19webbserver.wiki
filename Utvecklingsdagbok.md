@@ -35,7 +35,17 @@ Idag fortsatte jag med att försöka komma på hur min databas skall fungera, al
 Jag har fortfarande problem med hur jag borde skapa mitt ER-diagram, skall jag skapa tabeller? Skall jag använda mig av relationstabeller? Hur skall de se ut i mitt ER-diagram. Jag valde att göra de tabeller som jag vet hur de skall se ut och lämnar det tills nästa lektion. Jag hade också problem med att komma igång med scss eftersom det var längesen jag jobbade med detta. Jag kollade på hur mina klasskamrater gjorde och det var därefter lätt att komma igång. Ett litet problme jag hade i min styling av sidan var att mina h1:or hade en margin som skapade ett vitt område över min body vilket jag löste genom att söka på nätet.
 
 ### Vad ska jag göra nästa gång?
-Jag skall fortsätta att styla och fråga någon på webbserverprogrammeringen om hur jag skall tänka när jag gör ER-diagram.
+Jag skall fortsätta att styla sidan, skapa fler delsidor och fråga någon på webbserverprogrammeringen om hur jag skall tänka när jag gör ER-diagram.
 
+# Delsidor, ER-diagram och css
+_11/04/2019_
+### Vad gjorde jag?
+Idag frågade jag David om hur jag skulle göra mitt ER-diagram, jag strukturerade det efter dessa anvisningar. Jag fortsatte att styla min sida samt skapade och routade olika delsidor såsom "login", "signup" och "All clothes".
+
+### Problem
+Jag hade ju problem med mitt ER-diagram men det fixade jag delvis. Vet fortfarande inte riktigt hur man ska koppla ihop alla tables i databasen. Jag hade problem med att routa sidor. Visste inte vad jag skulle skriva i min router.js. Fick hjälp av David. Jag har nu problem när jag skall försöka koppla ihop frontend och backend då ja inte är säker på hur man skall göra detta. Jag hade inte tid att fråga David och inga kompisar som gjorde samma projekt.
+
+### Vad ska jag göra nästa gång?
+Jag skall fråga om hur man kopplar ihop frontend och backend samt skapa ett inloggningssystem.
 
 
