@@ -48,4 +48,13 @@ Jag hade ju problem med mitt ER-diagram men det fixade jag delvis. Vet fortfaran
 ### Vad ska jag göra nästa gång?
 Jag skall fråga om hur man kopplar ihop frontend och backend samt skapa ett inloggningssystem.
 
+# Inloggnings system
+_02/05/2019_
+### Vad gjorde jag?
+Jag försökte skapa ett inloggningssystem, jag hade under webbutvecklingslektionen lärt mig hur man skulle strukturera inloggningssytemet i js men inte hur man routar/skapar params mellan front och backend. Detta fick jag hjälp med idag.
 
+### Problem
+Jag visste alltså inte hur jag skapade params i inloggnigsformuläret och fick fråga david om detta, han visade hur man kom åt backend samt skapade params. Jag hade därefter svårt med att använda params, skapa vilkor för om inloggningen fungerade, samt skicka tillbaka resultatet till frontend. Jag frågade David om detta med och han förklarade hur jag skulle använda params för att få rätt svar tillbaka till frontend.  
+
+### Vad ska jag göra nästa gång?
+Jag har nu verktygen att skapa inloggningssystemet och jag ska ny sätta ihop alla delar till ett fungerande sådant.
