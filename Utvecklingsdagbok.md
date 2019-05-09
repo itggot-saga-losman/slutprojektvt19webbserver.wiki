@@ -58,3 +58,14 @@ Jag visste alltså inte hur jag skapade params i inloggnigsformuläret och fick 
 
 ### Vad ska jag göra nästa gång?
 Jag har nu verktygen att skapa inloggningssystemet och jag ska ny sätta ihop alla delar till ett fungerande sådant.
+
+# Dokumentation och separerade front-/backend
+_09/05/2019_
+### Vad gjorde jag?
+Jag laddade ner git för att fixa en bra dokumentation.
+
+### Problem
+Jag hade problem med en massa idag, först hade jag problem med att fixa gems, de klagade på att jag inte hade laddat ner git, vilket jag hade... Jag installerade om git vilket inte heller fungerade och frågade David, det visade sig att man var tvungen att starta om kommandotolken. Jag gjorde en massa småfel när jag skulle fixa dokumentationen vilket jag löste genom att fråga David. Jag hade även svårt med hur jag skulle undersöka om mina routs och params funkade och lärde mig hur man undersökte detta med git.
+
+### Vad ska jag göra nästa gång?
+Jag skall försöka fixa ett fungerande inloggningssystem. För en gångs skull.... Kanske.
